@@ -51,3 +51,5 @@ Thesis: _Analysis and Implementation of Algorithms for Scheduling Problems_
 ## 🤝 Connect
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-05122A?style=flat&logo=linkedin)](https://linkedin.com/in/bliberi)
+[![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)](https://github.com/bliberi)
+[![GitLab](https://img.shields.io/badge/-GitLab-05122A?style=flat&logo=gitlab)](https://gitlab.com/bliberi)
